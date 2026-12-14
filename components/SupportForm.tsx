@@ -187,37 +187,39 @@ function SupportRequestForm() {
         {fieldError('name')}
       </div>
 
-      <p className="-mb-2 text-sm text-[#001F3F]/80">
-        Leave an email or phone number (or both) so we can follow up.
-      </p>
+      <div>
+        <p className="mb-3 text-sm text-[#001F3F]/80">
+          Leave an email or phone number (or both) so we can follow up.
+        </p>
 
-      <div className="grid gap-5 sm:grid-cols-2">
-        <div>
-          <label className={labelClass} htmlFor="support-email">
-            Email
-          </label>
-          <input
-            type="email"
-            inputMode="email"
-            autoComplete="email"
-            placeholder="name@example.com"
-            {...fieldProps('email')}
-          />
-          {fieldError('email')}
-          <ValidationError field="email" errors={state.errors} className={errorTextClass} />
-        </div>
-        <div>
-          <label className={labelClass} htmlFor="support-phone">
-            Phone
-          </label>
-          <input
-            type="tel"
-            inputMode="tel"
-            autoComplete="tel"
-            placeholder="610-555-1234"
-            {...fieldProps('phone')}
-          />
-          {fieldError('phone')}
+        <div className="grid gap-5 sm:grid-cols-2">
+          <div>
+            <label className={labelClass} htmlFor="support-email">
+              Email
+            </label>
+            <input
+              type="email"
+              inputMode="email"
+              autoComplete="email"
+              placeholder="name@example.com"
+              {...fieldProps('email')}
+            />
+            {fieldError('email')}
+            <ValidationError field="email" errors={state.errors} className={errorTextClass} />
+          </div>
+          <div>
+            <label className={labelClass} htmlFor="support-phone">
+              Phone
+            </label>
+            <input
+              type="tel"
+              inputMode="tel"
+              autoComplete="tel"
+              placeholder="610-555-1234"
+              {...fieldProps('phone')}
+            />
+            {fieldError('phone')}
+          </div>
         </div>
       </div>
 
