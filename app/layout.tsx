@@ -1,13 +1,18 @@
 import type { Metadata } from "next";
-import { Geist } from "next/font/google";
+import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import GoogleAdsTag from "@/components/GoogleAdsTag";
 import "./globals.css";
 
-const geistSans = Geist({
+// Geist (latin, variable weight) is kept in the repo so builds never download fonts.
+// Source: @fontsource-variable/geist 5.3.1; licensed under the SIL OFL 1.1 (fonts/Geist-OFL.txt).
+const geistSans = localFont({
+  src: "./fonts/geist-latin-variable.woff2",
+  weight: "100 900",
+  style: "normal",
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
